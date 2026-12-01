@@ -1,0 +1,1 @@
+-- Seed files are maintained in ../supabase/seeds.

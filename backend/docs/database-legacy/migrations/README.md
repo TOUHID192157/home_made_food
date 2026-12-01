@@ -1,0 +1,1 @@
+-- Database migrations are maintained in ../supabase/migrations for Supabase CLI compatibility.
